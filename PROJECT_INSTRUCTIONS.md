@@ -38,9 +38,6 @@ Team members should collaborate on the application's architecture, design,
 implementation, testing, and documentation while using Git to manage
 shared development.
 
-## Team Assignments (TBA)
-
-
 ## Tools and Technologies Used
 
 ### Required Technologies
