@@ -1,95 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="" />
+    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/cards/CardSet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auctions/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/cards/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/drafts/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Inval1dUser"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Inval1dUser&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Inval1dUser/Project3.git",
-    "accountId": "1bc2a61f-61fe-4b7f-b9d2-1a00f8f0dead"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Inval1dUser/Project3.git&quot;,
+    &quot;accountId&quot;: &quot;1bc2a61f-61fe-4b7f-b9d2-1a00f8f0dead&quot;
   }
-}]]></component>
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.195172221214304" />
-      <entry key="MS500" value="1.9857565832909978" />
-      <entry key="S2" value="4.022973769262536" />
-      <entry key="S5" value="11.302177102316241" />
-      <entry key="S10" value="21.74396274223111" />
-      <entry key="S30" value="37.1731681429866" />
-      <entry key="S60" value="43.01484625111013" />
-      <entry key="M2" value="46.36683566427434" />
-      <entry key="M5" value="51.33999581392051" />
-      <entry key="M10" value="65.04614643080927" />
-      <entry key="M15" value="77.50229741403541" />
-      <entry key="M30" value="99.3905171738879" />
-      <entry key="H1" value="115.9684593204638" />
-      <entry key="H2" value="126.2016185263713" />
-      <entry key="H4" value="131.89090610254271" />
-      <entry key="D1" value="136.9513700582925" />
-      <entry key="W1" value="137.84943258366945" />
+      <entry key="MS100" value="1.0118415356758625" />
+      <entry key="MS500" value="1.4118247020011105" />
+      <entry key="S2" value="1.8772422509544757" />
+      <entry key="S5" value="2.5256528131242497" />
+      <entry key="S10" value="3.928660682502388" />
+      <entry key="S30" value="7.238196646957286" />
+      <entry key="S60" value="8.926330293633756" />
+      <entry key="M2" value="10.987590496336617" />
+      <entry key="M5" value="16.449707443526226" />
+      <entry key="M10" value="23.71166669137597" />
+      <entry key="M15" value="31.740866545867206" />
+      <entry key="M30" value="57.810134217665194" />
+      <entry key="H1" value="113.63674356608165" />
+      <entry key="H2" value="216.94154218473244" />
+      <entry key="H4" value="340.2568757333376" />
+      <entry key="D1" value="530.5311322191475" />
+      <entry key="W1" value="575.9628514061641" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.2608058924212332E-23" />
+      <entry key="MS500" value="2.6310532990052305E-5" />
+      <entry key="S2" value="0.0716801734588846" />
+      <entry key="S5" value="0.36889084633510055" />
+      <entry key="S10" value="0.7335386464817222" />
+      <entry key="S30" value="1.3621526844369851" />
+      <entry key="S60" value="1.6392885210919586" />
+      <entry key="M2" value="1.807551026623273" />
+      <entry key="M5" value="1.9198898524526646" />
+      <entry key="M10" value="1.9658986998209325" />
+      <entry key="M15" value="2.0243763566324926" />
+      <entry key="M30" value="2.440579096969527" />
+      <entry key="H1" value="3.5181987501224254" />
+      <entry key="H2" value="4.952539697683824" />
+      <entry key="H4" value="6.184408144102201" />
+      <entry key="D1" value="7.645534564147544" />
+      <entry key="W1" value="7.94790952955906" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.3016803320740801" />
-      <entry key="MS500" value="1.339618105259262" />
-      <entry key="S2" value="3.6609180693378462" />
-      <entry key="S5" value="11.11033173316512" />
-      <entry key="S10" value="21.634476519037538" />
-      <entry key="S30" value="37.13205020477143" />
-      <entry key="S60" value="42.99352812617299" />
-      <entry key="M2" value="46.355965731492304" />
-      <entry key="M5" value="51.33543645046773" />
-      <entry key="M10" value="65.04349328960004" />
-      <entry key="M15" value="77.5002978323099" />
-      <entry key="M30" value="99.38931355813804" />
-      <entry key="H1" value="115.96778014841337" />
-      <entry key="H2" value="126.20125504245534" />
-      <entry key="H4" value="131.89071771492897" />
-      <entry key="D1" value="136.95133767496347" />
-      <entry key="W1" value="137.84942793249488" />
+      <entry key="MS100" value="0.9442357669119311" />
+      <entry key="MS500" value="1.393522511345531" />
+      <entry key="S2" value="1.925347195336897" />
+      <entry key="S5" value="2.8530803561465308" />
+      <entry key="S10" value="4.622821480854818" />
+      <entry key="S30" value="8.577633975527172" />
+      <entry key="S60" value="10.55224417939836" />
+      <entry key="M2" value="12.787639701280549" />
+      <entry key="M5" value="18.36603111433889" />
+      <entry key="M10" value="25.675392734743177" />
+      <entry key="M15" value="33.763523035563686" />
+      <entry key="M30" value="60.24924493548023" />
+      <entry key="H1" value="117.15316469479856" />
+      <entry key="H2" value="221.8922476202495" />
+      <entry key="H4" value="346.439875481847" />
+      <entry key="D1" value="538.1763208018642" />
+      <entry key="W1" value="583.9107079710941" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NshUXzAK54ovY7ZOGAALG5XWii" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -99,13 +130,20 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "dev",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "platform-credits",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "ts.external.directory.path": "/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib"
   }
 }]]></component>
   <component name="SharedIndexes">
