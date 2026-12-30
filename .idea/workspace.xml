@@ -6,19 +6,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/UserController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/cards/CardSet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/PasswordConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/AuthModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/weatherAppParts/AuthModal.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/weatherAppParts/Navbar.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/backend/mvnw" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/DraftsimApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/DraftsimApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auctions/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/users/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/sessionModel.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/SessionModel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/authRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/AuthRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/service/authService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/service/AuthService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/cards/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/config/.gitkeep" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/.gitkeep" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/drafts/.gitkeep" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,61 +68,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0118415356758625" />
-      <entry key="MS500" value="1.4118247020011105" />
-      <entry key="S2" value="1.8772422509544757" />
-      <entry key="S5" value="2.5256528131242497" />
-      <entry key="S10" value="3.928660682502388" />
-      <entry key="S30" value="7.238196646957286" />
-      <entry key="S60" value="8.926330293633756" />
-      <entry key="M2" value="10.987590496336617" />
-      <entry key="M5" value="16.449707443526226" />
-      <entry key="M10" value="23.71166669137597" />
-      <entry key="M15" value="31.740866545867206" />
-      <entry key="M30" value="57.810134217665194" />
-      <entry key="H1" value="113.63674356608165" />
-      <entry key="H2" value="216.94154218473244" />
-      <entry key="H4" value="340.2568757333376" />
-      <entry key="D1" value="530.5311322191475" />
-      <entry key="W1" value="575.9628514061641" />
+      <entry key="MS100" value="6.567113783262946E-205" />
+      <entry key="MS500" value="1.4570555269866363E-41" />
+      <entry key="S2" value="6.74244344505155E-11" />
+      <entry key="S5" value="1.4360588212301932E-4" />
+      <entry key="S10" value="0.022796770808745058" />
+      <entry key="S30" value="0.8780575228448325" />
+      <entry key="S60" value="2.685171335943119" />
+      <entry key="M2" value="5.055632103001782" />
+      <entry key="M5" value="8.287931133746476" />
+      <entry key="M10" value="11.578903852970427" />
+      <entry key="M15" value="15.197162752529103" />
+      <entry key="M30" value="38.663929671651445" />
+      <entry key="H1" value="117.20405875559678" />
+      <entry key="H2" value="277.8615175352344" />
+      <entry key="H4" value="506.88623793967326" />
+      <entry key="D1" value="1218.598762949847" />
+      <entry key="W1" value="1657.6150571767078" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.2608058924212332E-23" />
-      <entry key="MS500" value="2.6310532990052305E-5" />
-      <entry key="S2" value="0.0716801734588846" />
-      <entry key="S5" value="0.36889084633510055" />
-      <entry key="S10" value="0.7335386464817222" />
-      <entry key="S30" value="1.3621526844369851" />
-      <entry key="S60" value="1.6392885210919586" />
-      <entry key="M2" value="1.807551026623273" />
-      <entry key="M5" value="1.9198898524526646" />
-      <entry key="M10" value="1.9658986998209325" />
-      <entry key="M15" value="2.0243763566324926" />
-      <entry key="M30" value="2.440579096969527" />
-      <entry key="H1" value="3.5181987501224254" />
-      <entry key="H2" value="4.952539697683824" />
-      <entry key="H4" value="6.184408144102201" />
-      <entry key="D1" value="7.645534564147544" />
-      <entry key="W1" value="7.94790952955906" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000001975018" />
+      <entry key="S5" value="1.000219190909422" />
+      <entry key="S10" value="1.0275300513166374" />
+      <entry key="S30" value="1.969362083844829" />
+      <entry key="S60" value="4.050366210674737" />
+      <entry key="M2" value="6.881239432875909" />
+      <entry key="M5" value="10.25135640374487" />
+      <entry key="M10" value="12.442912303513522" />
+      <entry key="M15" value="13.570338950393422" />
+      <entry key="M30" value="15.364743708952" />
+      <entry key="H1" value="18.19911741245763" />
+      <entry key="H2" value="25.133360691467754" />
+      <entry key="H4" value="38.42116282242747" />
+      <entry key="D1" value="80.2631659494204" />
+      <entry key="W1" value="100.57957564089863" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9442357669119311" />
-      <entry key="MS500" value="1.393522511345531" />
-      <entry key="S2" value="1.925347195336897" />
-      <entry key="S5" value="2.8530803561465308" />
-      <entry key="S10" value="4.622821480854818" />
-      <entry key="S30" value="8.577633975527172" />
-      <entry key="S60" value="10.55224417939836" />
-      <entry key="M2" value="12.787639701280549" />
-      <entry key="M5" value="18.36603111433889" />
-      <entry key="M10" value="25.675392734743177" />
-      <entry key="M15" value="33.763523035563686" />
-      <entry key="M30" value="60.24924493548023" />
-      <entry key="H1" value="117.15316469479856" />
-      <entry key="H2" value="221.8922476202495" />
-      <entry key="H4" value="346.439875481847" />
-      <entry key="D1" value="538.1763208018642" />
-      <entry key="W1" value="583.9107079710941" />
+      <entry key="MS100" value="3.133364007721933E-4" />
+      <entry key="MS500" value="0.19916002407139566" />
+      <entry key="S2" value="0.668037039355469" />
+      <entry key="S5" value="0.8512867747609995" />
+      <entry key="S10" value="0.9689193665084944" />
+      <entry key="S30" value="2.7672689881421353" />
+      <entry key="S60" value="6.631577735835853" />
+      <entry key="M2" value="11.840107167858385" />
+      <entry key="M5" value="18.475761434230375" />
+      <entry key="M10" value="23.97839783939274" />
+      <entry key="M15" value="28.733789942838794" />
+      <entry key="M30" value="54.00747513650634" />
+      <entry key="H1" value="135.38858109081298" />
+      <entry key="H2" value="302.9831702914098" />
+      <entry key="H4" value="545.2977745447042" />
+      <entry key="D1" value="1298.85860083918" />
+      <entry key="W1" value="1758.1940500748062" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -131,8 +143,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.DraftsimApplication.executor": "Run",
     "git-widget-placeholder": "platform-credits",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/beckchandler/IdeaProjects/Project3/frontend/src/weatherAppParts",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -143,9 +157,40 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "configurable.group.editor",
     "ts.external.directory.path": "/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/src/weatherAppParts" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config" />
+      <recent name="$PROJECT_DIR$/frontend/src/weatherAppParts" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="DraftsimApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="draftsim" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.carddraft.draftsim.DraftsimApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.carddraft.draftsim.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.DraftsimApplication" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -165,5 +210,13 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="&quot;added models&quot;" />
+    <MESSAGE value="added sessionModel" />
+    <MESSAGE value="revisioned structure" />
+    <MESSAGE value="filled out authRepository and changed signatures in sessionModel" />
+    <MESSAGE value="added actuator" />
+    <option name="LAST_COMMIT_MESSAGE" value="added actuator" />
   </component>
 </project>

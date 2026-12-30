@@ -15,7 +15,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @NoArgsConstructor
-public class sessionModel {
+public class SessionModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
