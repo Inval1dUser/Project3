@@ -5,31 +5,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/PasswordConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/SecurityConfig.java" afterDir="false" />
+    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="updated UserRepository">
       <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/controller/AuthController.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/AuthModel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/UserRepository.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/frontend/src/weatherAppParts/AuthModal.tsx" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/frontend/src/weatherAppParts/Navbar.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/backend/mvnw" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/DraftsimApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/DraftsimApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auctions/.gitkeep" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/users/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/sessionModel.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/SessionModel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/authRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/repository/AuthRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/service/authService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/service/AuthService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/cards/.gitkeep" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/config/.gitkeep" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/.gitkeep" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/drafts/.gitkeep" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,61 +58,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="6.567113783262946E-205" />
-      <entry key="MS500" value="1.4570555269866363E-41" />
-      <entry key="S2" value="6.74244344505155E-11" />
-      <entry key="S5" value="1.4360588212301932E-4" />
-      <entry key="S10" value="0.022796770808745058" />
-      <entry key="S30" value="0.8780575228448325" />
-      <entry key="S60" value="2.685171335943119" />
-      <entry key="M2" value="5.055632103001782" />
-      <entry key="M5" value="8.287931133746476" />
-      <entry key="M10" value="11.578903852970427" />
-      <entry key="M15" value="15.197162752529103" />
-      <entry key="M30" value="38.663929671651445" />
-      <entry key="H1" value="117.20405875559678" />
-      <entry key="H2" value="277.8615175352344" />
-      <entry key="H4" value="506.88623793967326" />
-      <entry key="D1" value="1218.598762949847" />
-      <entry key="W1" value="1657.6150571767078" />
+      <entry key="MS100" value="3.888918170447103E-4" />
+      <entry key="MS500" value="0.278428805566468" />
+      <entry key="S2" value="1.5170474193718937" />
+      <entry key="S5" value="2.324507529590891" />
+      <entry key="S10" value="3.129700570426199" />
+      <entry key="S30" value="7.186445352058371" />
+      <entry key="S60" value="15.65471370514886" />
+      <entry key="M2" value="34.6566566329345" />
+      <entry key="M5" value="72.62331981816517" />
+      <entry key="M10" value="99.41310637649403" />
+      <entry key="M15" value="112.96359918896847" />
+      <entry key="M30" value="145.5721090914197" />
+      <entry key="H1" value="226.2803152224257" />
+      <entry key="H2" value="387.87292893272036" />
+      <entry key="H4" value="619.5023438053973" />
+      <entry key="D1" value="1339.5741790489856" />
+      <entry key="W1" value="1782.6513146565082" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000001975018" />
-      <entry key="S5" value="1.000219190909422" />
-      <entry key="S10" value="1.0275300513166374" />
-      <entry key="S30" value="1.969362083844829" />
-      <entry key="S60" value="4.050366210674737" />
-      <entry key="M2" value="6.881239432875909" />
-      <entry key="M5" value="10.25135640374487" />
-      <entry key="M10" value="12.442912303513522" />
-      <entry key="M15" value="13.570338950393422" />
-      <entry key="M30" value="15.364743708952" />
-      <entry key="H1" value="18.19911741245763" />
-      <entry key="H2" value="25.133360691467754" />
-      <entry key="H4" value="38.42116282242747" />
-      <entry key="D1" value="80.2631659494204" />
-      <entry key="W1" value="100.57957564089863" />
+      <entry key="MS500" value="1.000000000000001" />
+      <entry key="S2" value="1.0002470315946288" />
+      <entry key="S5" value="1.05733656072942" />
+      <entry key="S10" value="1.4201984570380182" />
+      <entry key="S30" value="3.3067261368373795" />
+      <entry key="S60" value="5.242877899652273" />
+      <entry key="M2" value="7.598329966324794" />
+      <entry key="M5" value="12.450720421615925" />
+      <entry key="M10" value="17.075740374586395" />
+      <entry key="M15" value="19.632532936418723" />
+      <entry key="M30" value="23.381276292375514" />
+      <entry key="H1" value="27.389886220362726" />
+      <entry key="H2" value="34.89168925410309" />
+      <entry key="H4" value="48.48580779918828" />
+      <entry key="D1" value="90.94277596072254" />
+      <entry key="W1" value="111.52240331695775" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.133364007721933E-4" />
-      <entry key="MS500" value="0.19916002407139566" />
-      <entry key="S2" value="0.668037039355469" />
-      <entry key="S5" value="0.8512867747609995" />
-      <entry key="S10" value="0.9689193665084944" />
-      <entry key="S30" value="2.7672689881421353" />
-      <entry key="S60" value="6.631577735835853" />
-      <entry key="M2" value="11.840107167858385" />
-      <entry key="M5" value="18.475761434230375" />
-      <entry key="M10" value="23.97839783939274" />
-      <entry key="M15" value="28.733789942838794" />
-      <entry key="M30" value="54.00747513650634" />
-      <entry key="H1" value="135.38858109081298" />
-      <entry key="H2" value="302.9831702914098" />
-      <entry key="H4" value="545.2977745447042" />
-      <entry key="D1" value="1298.85860083918" />
-      <entry key="W1" value="1758.1940500748062" />
+      <entry key="MS100" value="0.047097573798934866" />
+      <entry key="MS500" value="0.8194001979691473" />
+      <entry key="S2" value="2.373751389137057" />
+      <entry key="S5" value="3.313281893893138" />
+      <entry key="S10" value="4.467687599284979" />
+      <entry key="S30" value="10.34073094932446" />
+      <entry key="S60" value="20.753380387613767" />
+      <entry key="M2" value="42.142415651619324" />
+      <entry key="M5" value="84.99599948005155" />
+      <entry key="M10" value="116.4318973895216" />
+      <entry key="M15" value="132.55059754464224" />
+      <entry key="M30" value="168.92415041224345" />
+      <entry key="H1" value="253.65095560063975" />
+      <entry key="H2" value="422.75043546498654" />
+      <entry key="H4" value="667.9772346827227" />
+      <entry key="D1" value="1430.5133865002329" />
+      <entry key="W1" value="1894.1730993248023" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -217,6 +207,11 @@
     <MESSAGE value="revisioned structure" />
     <MESSAGE value="filled out authRepository and changed signatures in sessionModel" />
     <MESSAGE value="added actuator" />
-    <option name="LAST_COMMIT_MESSAGE" value="added actuator" />
+    <MESSAGE value="added UserRepository" />
+    <MESSAGE value="updated and added auth files" />
+    <MESSAGE value="added PasswordConfig w/passwordEncoder" />
+    <MESSAGE value="update to package.json and package-lock.json" />
+    <MESSAGE value="updated UserRepository" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated UserRepository" />
   </component>
 </project>

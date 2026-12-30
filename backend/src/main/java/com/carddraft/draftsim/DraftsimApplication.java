@@ -9,5 +9,4 @@ public class DraftsimApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(DraftsimApplication.class, args);
 	}
-
 }

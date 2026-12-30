@@ -1,15 +1,16 @@
-import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Navbar from "./weatherAppParts/Navbar.tsx";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
+      <>
+        <section id="navbar">
+          <Navbar />
+        </section>
+      < section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
@@ -21,13 +22,14 @@ function App() {
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
+        <section>
+          <button type="button" className="login-button">
+            Login
+          </button>
+          <button type="button" className="register-button">
+            Register
+          </button>
+        </section>
       </section>
 
       <div className="ticks"></div>
@@ -115,7 +117,7 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
-    </>
+      </>
   )
 }
 
