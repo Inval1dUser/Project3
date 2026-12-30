@@ -1,36 +1,42 @@
 package com.carddraft.draftsim.auth.model;
 
-
 import jakarta.persistence.*;
-import jdk.jfr.Timestamp;
-import org.hibernate.annotations.UuidGenerator;
-import org.hibernate.mapping.PrimaryKey;
-import org.w3c.dom.Text;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
 
+import java.time.Instant;
 import java.util.UUID;
 
 @Entity
 @Table(name = "session")
+@Getter
+@Setter
+@NoArgsConstructor
 public class sessionModel {
 
-    @UuidGenerator
+    @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
     @Column(nullable = false)
-    private Timestamp expiresAt;
+    private Instant expiresAt;
 
-    @Column(nullable = false)
+    @Column(nullable = false, unique = true)
     private String token;
 
-    @Timestamp
-    @Column(nullable = false)
-    private Timestamp createdAt;
+    @CreationTimestamp
+    @Column(nullable = false, updatable = false)
+    private Instant createdAt;
 
-    @Timestamp
+    @UpdateTimestamp
     @Column(nullable = false)
-    private Timestamp updatedAt;
+    private Instant updatedAt;
 
-    private UUID userId;
+    // Matches User.id
+    @Column(nullable = false)
+    private Long userId;
 
 }
