@@ -1,18 +1,15 @@
 package com.carddraft.draftsim.auth.repository;
 
+import com.carddraft.draftsim.auth.model.AuthModel;
 import com.carddraft.draftsim.users.User;
-import jakarta.transaction.Transactional;
+import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import java.util.Optional;
 import java.util.UUID;
 
 @Repository
-public interface UserRepository {
-    Optional<User> findByUsername(String user);
+public interface UserRepository extends JpaRepository<User, UUID> {
 
-    Optional<User> findByUserId(UUID uuid);
-
-    @Transactional
-    void deleteByUserId(UUID uuid);
+    boolean findByUsername(String username);
+    boolean findByEmail(String email);
 }
