@@ -1,5 +1,6 @@
 package com.carddraft.draftsim.auth.model;
 
+import com.carddraft.draftsim.drafts.Draft;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -8,6 +9,8 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.Instant;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.UUID;
 
 // Maps the existing "users" table in Neon
@@ -44,5 +47,8 @@ public class AuthModel {
     @CreationTimestamp
     @Column(nullable = false, updatable = false)
     private Instant createdAt;
+
+    @OneToMany(mappedBy = "owner")
+    private List<Draft> drafts = new ArrayList<>();
 
 }

@@ -37,6 +37,6 @@ public class SessionModel {
 
     // Matches User.id
     @Column(nullable = false)
-    private Long userId;
+    private UUID userId;
 
 }
