@@ -3,6 +3,7 @@ package com.carddraft.draftsim.drafts.service;
 import com.carddraft.draftsim.drafts.model.DraftSession;
 import com.carddraft.draftsim.drafts.repository.DraftRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Service;
 
 import java.time.Instant;
@@ -14,10 +15,6 @@ public class DraftService {
 
     @Autowired
     private DraftRepository draftRepository;
-    @Autowired
-    private CardService cardService;
-    @Autowired
-    private UserService userService;
 
     public List<DraftSession> getAllDraftSessions() {
         return draftRepository.findAll();
@@ -32,16 +29,25 @@ public class DraftService {
 
         Instant timestamp = Instant.now();
         Long seed = timestamp.toEpochMilli();
+//        Integer ratesVersion = restClient.get().uri(".../cards/rates/latest").retrieve().body(Integer.class);
+        Integer ratesVersion = 0; // TODO: replace with the line above ^^^
         var session = draftRepository.save(new DraftSession(
                 userId,
                 setId,
-                cardService.getLatestRatesVersion(),
+                ratesVersion,
                 seed,
                 timestamp
         ));
 
-        userService.purchasePack(userId, setId, session.getId(), timestamp); // records a purchase transaction
-        return cardService.generatePack(userId, session); // returns list of cards
+//        restClient.post()
+//                .uri(".../users/purchase")
+//                .body("userId},{setId},{sessionId},{timestamp}")
+//                .retrieve(); // POST to user controller
+//        return restClient.get()
+//                .uri(".../cards/generate/{userId}/{setId}", userId, setId)
+//                .retrieve()
+//                .body(new ParameterizedTypeReference<List<OwnedCard>>() {});
+        return null;
     }
 
 }
