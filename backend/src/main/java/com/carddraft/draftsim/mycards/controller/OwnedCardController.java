@@ -1,5 +1,6 @@
 package com.carddraft.draftsim.mycards.controller;
 
+import java.security.Principal;
 import java.util.List;
 
 import org.springframework.http.ResponseEntity;
@@ -17,8 +18,8 @@ public class OwnedCardController {
     OwnedCardService ownedCardService;
 
     @GetMapping
-    public ResponseEntity<List<MyCardResponse>> getAllMyCards(){
-        return ResponseEntity.ok(ownedCardService.getAllOwnedCards());
+    public ResponseEntity<List<MyCardResponse>> getAllMyCards(Principal principal){
+        return ResponseEntity.ok(ownedCardService.getAllOwnedCards(principal.getName()));
     }
     
 }

@@ -29,7 +29,9 @@ public interface OwnedCardRepository extends JpaRepository<OwnedCard, UUID>{
         FROM owned_cards o
         JOIN users u ON u.id = o.user_id
         JOIN cards c ON c.id = o.card_id
-        WHERE u.username = :username 
+        WHERE u.username = :username
+        AND o.sold_at IS NULL
+        ORDER BY o.acquired_at DESC 
         """, nativeQuery = true)
     List<ownedCardRow> getMyCardsByUsername(@Param("username") String username);
 

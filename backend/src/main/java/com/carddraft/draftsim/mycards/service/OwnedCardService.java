@@ -11,12 +11,7 @@ public class OwnedCardService {
 
     OwnedCardRepository repository;
 
-    String username = SecurityContextHolder
-        .getContext()
-        .getAuthentication()
-        .getName();
-
-    public List<MyCardResponse> getAllOwnedCards(){
+    public List<MyCardResponse> getAllOwnedCards(String username){
         return repository.getMyCardsByUsername(username).stream()
         .map(
             row -> new MyCardResponse(row.getOwnerId(), row.getCardId(), row.getName(),
