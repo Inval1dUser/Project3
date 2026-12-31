@@ -11,5 +11,6 @@ public record MyCardResponse(
     String rarity,
     String cardType,
     Integer sellValue,
-    Instant acquiredAt
+    Instant acquiredAt,
+    UUID ownedCardId
 ) {}

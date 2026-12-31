@@ -36,8 +36,8 @@ public class OwnedCard {
     @Column(name = "pick_index", nullable = false)
     private Integer pickIndex;
 
-    @Column(name = "accuired_at", nullable = false)
-    private Instant accuiredAt;
+    @Column(name = "acquired_at", nullable = false)
+    private Instant acquiredAt;
 
     @Column(name = "sold_at")
     private Instant soldAt;

@@ -11,15 +11,18 @@ import org.springframework.web.bind.annotation.RestController;
 import com.carddraft.draftsim.mycards.dto.MyCardResponse;
 import com.carddraft.draftsim.mycards.service.OwnedCardService;
 
-@RequestMapping("/mycards")
 @RestController
+@RequestMapping("/mycards")
 public class OwnedCardController {
 
-    OwnedCardService ownedCardService;
+    private final OwnedCardService ownedCardService;
+
+    public OwnedCardController(OwnedCardService ownedCardService) {
+        this.ownedCardService = ownedCardService;
+    }
 
     @GetMapping
-    public ResponseEntity<List<MyCardResponse>> getAllMyCards(Principal principal){
+    public ResponseEntity<List<MyCardResponse>> getAllMyCards(Principal principal) {
         return ResponseEntity.ok(ownedCardService.getAllOwnedCards(principal.getName()));
     }
-    
 }
