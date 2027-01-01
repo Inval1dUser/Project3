@@ -18,10 +18,12 @@ public class SecurityConfig {
                 // Safe while the API authenticates with a token header, not a cookie
                 .csrf(AbstractHttpConfigurer::disable)
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/auth/login", "/auth/register", "/error").permitAll()
+                        .requestMatchers("/", "/Login", "/auth/login", "/auth/register", "/error").permitAll()
                         .anyRequest().authenticated()
                 )
-                .formLogin(Customizer.withDefaults())
+                .formLogin(f -> f
+                        .loginPage("/login").permitAll()
+                )
                 .httpBasic(Customizer.withDefaults())
                 .logout(Customizer.withDefaults());
 
