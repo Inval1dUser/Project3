@@ -5,10 +5,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="updated SecurityConfig">
+    <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="updated pom.xml">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/vite.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/controller/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/Login.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/Login.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,61 +67,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8760683722609012E-4" />
-      <entry key="MS500" value="0.18895732360937714" />
-      <entry key="S2" value="1.478814203260512" />
-      <entry key="S5" value="3.6003752810949607" />
-      <entry key="S10" value="6.674072347793643" />
-      <entry key="S30" value="14.744873692430323" />
-      <entry key="S60" value="22.550029281352373" />
-      <entry key="M2" value="36.65103343391326" />
-      <entry key="M5" value="65.83221461531566" />
-      <entry key="M10" value="99.24688402449861" />
-      <entry key="M15" value="126.36433132828931" />
-      <entry key="M30" value="193.6326824462686" />
-      <entry key="H1" value="301.8433282721759" />
-      <entry key="H2" value="461.3105460754351" />
-      <entry key="H4" value="661.9315871006459" />
-      <entry key="D1" value="1756.252755069243" />
-      <entry key="W1" value="2873.334458304544" />
+      <entry key="MS100" value="1.8218759860597755E-8" />
+      <entry key="MS500" value="0.02854879283327685" />
+      <entry key="S2" value="0.5331238904717636" />
+      <entry key="S5" value="1.1344173274766995" />
+      <entry key="S10" value="1.5491617127579442" />
+      <entry key="S30" value="2.483090452385014" />
+      <entry key="S60" value="3.913371610584388" />
+      <entry key="M2" value="7.411445798330931" />
+      <entry key="M5" value="19.476629417294244" />
+      <entry key="M10" value="42.911328455434166" />
+      <entry key="M15" value="69.98941589628718" />
+      <entry key="M30" value="155.92787358228546" />
+      <entry key="H1" value="301.8962462305656" />
+      <entry key="H2" value="507.84714175755283" />
+      <entry key="H4" value="756.2211729171753" />
+      <entry key="D1" value="1921.8734988838246" />
+      <entry key="W1" value="3079.2844534487035" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000026159825" />
-      <entry key="S2" value="1.0071516904085642" />
-      <entry key="S5" value="1.1386000804503837" />
-      <entry key="S10" value="1.3722903174276544" />
-      <entry key="S30" value="1.7193873627576135" />
-      <entry key="S60" value="1.8501779612538143" />
-      <entry key="M2" value="1.9921742033854866" />
-      <entry key="M5" value="3.6071971815874235" />
-      <entry key="M10" value="9.454260677817567" />
-      <entry key="M15" value="16.253311774110504" />
-      <entry key="M30" value="33.56151988259233" />
-      <entry key="H1" value="56.2065675013556" />
-      <entry key="H2" value="89.61377361583907" />
-      <entry key="H4" value="144.9444247304556" />
-      <entry key="D1" value="379.6859772370112" />
-      <entry key="W1" value="527.4512260404722" />
+      <entry key="MS500" value="1.000000000001272" />
+      <entry key="S2" value="1.0010693652820721" />
+      <entry key="S5" value="1.0802184884524857" />
+      <entry key="S10" value="1.476995082786272" />
+      <entry key="S30" value="3.1415440896333444" />
+      <entry key="S60" value="4.631907624775126" />
+      <entry key="M2" value="6.628096399983677" />
+      <entry key="M5" value="10.717742917598217" />
+      <entry key="M10" value="15.317500827015548" />
+      <entry key="M15" value="19.000141686161196" />
+      <entry key="M30" value="30.77370318686233" />
+      <entry key="H1" value="53.66892768034288" />
+      <entry key="H2" value="90.82348808602427" />
+      <entry key="H4" value="150.33812807044217" />
+      <entry key="D1" value="397.96837274708025" />
+      <entry key="W1" value="554.309433318662" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.017160196734509383" />
-      <entry key="MS500" value="0.6300060682801263" />
-      <entry key="S2" value="2.2976654100373266" />
-      <entry key="S5" value="4.643245682487012" />
-      <entry key="S10" value="7.9831284447908155" />
-      <entry key="S30" value="16.435243121967325" />
-      <entry key="S60" value="24.382738729044412" />
-      <entry key="M2" value="38.62756178089369" />
-      <entry key="M5" value="69.39511042705666" />
-      <entry key="M10" value="108.6306307770219" />
-      <entry key="M15" value="142.54180285492595" />
-      <entry key="M30" value="227.12515684098025" />
-      <entry key="H1" value="357.99644222355755" />
-      <entry key="H2" value="550.8833807132161" />
-      <entry key="H4" value="806.8442096381971" />
-      <entry key="D1" value="2135.9262789692025" />
-      <entry key="W1" value="3400.7832701152042" />
+      <entry key="MS100" value="0.1496848380773673" />
+      <entry key="MS500" value="0.685020395473715" />
+      <entry key="S2" value="1.1508957485479916" />
+      <entry key="S5" value="1.8169191311804118" />
+      <entry key="S10" value="2.599388610802036" />
+      <entry key="S30" value="5.245551946637835" />
+      <entry key="S60" value="8.236332131991233" />
+      <entry key="M2" value="13.781882547819594" />
+      <entry key="M5" value="29.994621396802625" />
+      <entry key="M10" value="58.07090620921066" />
+      <entry key="M15" value="88.8562603051025" />
+      <entry key="M30" value="186.6021937158214" />
+      <entry key="H1" value="355.4913290108096" />
+      <entry key="H2" value="598.6163721261368" />
+      <entry key="H4" value="906.5194433228193" />
+      <entry key="D1" value="2319.827529166217" />
+      <entry key="W1" value="3633.5911612753666" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,30 +136,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.DraftsimApplication.executor": "Run",
-    "git-widget-placeholder": "platform-credits",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/beckchandler/IdeaProjects/Project3/frontend/src/features/auth",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "settings.typescriptcompiler",
-    "ts.external.directory.path": "/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DraftsimApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;platform-credits&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/beckchandler/IdeaProjects/Project3/frontend/src/features/auth&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.typescriptcompiler&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend/src/features/auth" />
@@ -168,6 +171,9 @@
       <recent name="$PROJECT_DIR$/frontend/src/features/auth" />
       <recent name="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/config" />
       <recent name="$PROJECT_DIR$/frontend/src/weatherAppParts" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.carddraft.draftsim" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.carddraft.draftsim.auth.service" />
@@ -214,9 +220,18 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="revisioned structure" />
-    <MESSAGE value="filled out authRepository and changed signatures in sessionModel" />
     <MESSAGE value="added actuator" />
     <MESSAGE value="added UserRepository" />
     <MESSAGE value="updated and added auth files" />
@@ -235,12 +250,14 @@
     <MESSAGE value="implemented AuthModel and SessionModel" />
     <MESSAGE value="deleted redundant AuthService.java and AuthController.java files" />
     <MESSAGE value="updated application.properties and workspace.xml" />
-    <MESSAGE value="changes" />
     <MESSAGE value="wrote auth files for front end" />
     <MESSAGE value="changes to auth pages" />
     <MESSAGE value="wrote ProtectedRoute.tsx" />
     <MESSAGE value="updated SecurityConfig" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated SecurityConfig" />
+    <MESSAGE value="updated DraftsimApplication" />
+    <MESSAGE value="changes" />
+    <MESSAGE value="updated pom.xml" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated pom.xml" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -249,6 +266,12 @@
           <properties class="org.springframework.data.core.PropertyReferenceException" package="org.springframework.data.core" />
           <option name="timeStamp" value="1" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/frontend/src/components/Login.tsx</url>
+          <line>77</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

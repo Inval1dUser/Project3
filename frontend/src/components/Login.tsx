@@ -62,13 +62,15 @@ export default function Login() {
             return;
         }
 
+        const remember = data.get('remember') !== null;
+
         setError('');
         setIsSubmitting(true);
         try {
             const response = await fetch('/auth/login', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ username, password }),
+                body: JSON.stringify({ username, password, remember }),
             });
             if (!response.ok) {
                 setError(response.status === 401
@@ -76,7 +78,7 @@ export default function Login() {
                     : `Login failed (error ${response.status}).`);
                 return;
             }
-            login(await response.json(), data.get('remember') !== null);
+            login(await response.json(), remember);
             navigate('/map', { replace: true });
         } catch {
             setError('Could not reach the server.');
