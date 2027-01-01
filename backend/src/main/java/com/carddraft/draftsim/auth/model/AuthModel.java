@@ -31,7 +31,6 @@ public class AuthModel {
     @Column(nullable = false, unique = true)
     private String email;
 
-    // BCrypt hash only, never the raw password
     @Column(nullable = false)
     private String passwordHash;
 

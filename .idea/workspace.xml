@@ -6,7 +6,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a7fb7fdb-016d-41db-909c-e3bd0ba43ed4" name="Changes" comment="updated application.properties and workspace.xml">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/AuthModel.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/carddraft/draftsim/auth/model/AuthModel.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,27 +23,27 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "history": [
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;history&quot;: [
     {
-      "state": "OPEN"
+      &quot;state&quot;: &quot;OPEN&quot;
     }
   ],
-  "lastFilter": {
-    "state": "OPEN"
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;
   }
-}]]></component>
-  <component name="GitHubPullRequestState"><![CDATA[{
-  "prStates": [
+}</component>
+  <component name="GitHubPullRequestState">{
+  &quot;prStates&quot;: [
     {
-      "id": {
-        "id": "PR_kwDOWb_xxM8AAAABb4CNkQ",
-        "number": 2
+      &quot;id&quot;: {
+        &quot;id&quot;: &quot;PR_kwDOWb_xxM8AAAABb4CNkQ&quot;,
+        &quot;number&quot;: 2
       },
-      "lastSeen": 1798826203646
+      &quot;lastSeen&quot;: 1798826203646
     }
   ]
-}]]></component>
+}</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Inval1dUser/Project3.git&quot;,
@@ -62,61 +62,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5637605904933922" />
-      <entry key="MS500" value="3.894775535615479" />
-      <entry key="S2" value="5.921688064849086" />
-      <entry key="S5" value="6.995817191287521" />
-      <entry key="S10" value="8.888363325719336" />
-      <entry key="S30" value="14.988013424057945" />
-      <entry key="S60" value="20.765504422985472" />
-      <entry key="M2" value="29.78289488484532" />
-      <entry key="M5" value="50.25594401607344" />
-      <entry key="M10" value="68.10794912221544" />
-      <entry key="M15" value="79.86826102348962" />
-      <entry key="M30" value="110.57413639813487" />
-      <entry key="H1" value="162.67209057256485" />
-      <entry key="H2" value="241.96579656101883" />
-      <entry key="H4" value="355.00092666152835" />
-      <entry key="D1" value="1329.03572427493" />
-      <entry key="W1" value="2344.24014589776" />
+      <entry key="MS100" value="1.0002314905348058" />
+      <entry key="MS500" value="1.3793542093083948" />
+      <entry key="S2" value="3.0808629134918806" />
+      <entry key="S5" value="4.061546103196356" />
+      <entry key="S10" value="4.498580642374085" />
+      <entry key="S30" value="5.824036099186565" />
+      <entry key="S60" value="10.275802077001565" />
+      <entry key="M2" value="20.09367191857856" />
+      <entry key="M5" value="43.32046113123582" />
+      <entry key="M10" value="64.47791376817463" />
+      <entry key="M15" value="77.9716714882619" />
+      <entry key="M30" value="110.69370816383129" />
+      <entry key="H1" value="164.04239746937606" />
+      <entry key="H2" value="244.25146333927123" />
+      <entry key="H4" value="358.0043186138968" />
+      <entry key="D1" value="1332.78716705116" />
+      <entry key="W1" value="2348.9254136085287" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.983377260049358E-40" />
-      <entry key="MS500" value="1.380344948482446E-8" />
-      <entry key="S2" value="0.012840660691813175" />
-      <entry key="S5" value="0.26702444055663666" />
-      <entry key="S10" value="0.8922871804681833" />
-      <entry key="S30" value="2.4496416645721566" />
-      <entry key="S60" value="3.619734317432232" />
-      <entry key="M2" value="4.908300924381532" />
-      <entry key="M5" value="6.767624129084167" />
-      <entry key="M10" value="8.028984549270906" />
-      <entry key="M15" value="8.694832700717692" />
-      <entry key="M30" value="11.061432673311336" />
-      <entry key="H1" value="21.826495471972592" />
-      <entry key="H2" value="53.18427224449948" />
-      <entry key="H4" value="104.49051240376282" />
-      <entry key="D1" value="309.21011897875303" />
-      <entry key="W1" value="433.4075601705512" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.06124926890585E-79" />
+      <entry key="S2" value="2.9905796523829194E-20" />
+      <entry key="S5" value="2.3627524133942285E-8" />
+      <entry key="S10" value="2.654228170967364E-4" />
+      <entry key="S30" value="0.16352359525264246" />
+      <entry key="S60" value="0.9352239685018813" />
+      <entry key="M2" value="2.494885666201215" />
+      <entry key="M5" value="5.162784729964232" />
+      <entry key="M10" value="7.012687972457238" />
+      <entry key="M15" value="7.944693716373891" />
+      <entry key="M30" value="10.573514002172635" />
+      <entry key="H1" value="21.33968438493879" />
+      <entry key="H2" value="52.58782535830268" />
+      <entry key="H4" value="103.9029443244036" />
+      <entry key="D1" value="308.9196474023573" />
+      <entry key="W1" value="433.349373527845" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5466393448088287" />
-      <entry key="MS500" value="3.8685659376063763" />
-      <entry key="S2" value="5.920642527010897" />
-      <entry key="S5" value="7.233665578391266" />
-      <entry key="S10" value="9.734620808127438" />
-      <entry key="S30" value="17.39430125213857" />
-      <entry key="S60" value="24.352760994435087" />
-      <entry key="M2" value="34.66835587938279" />
-      <entry key="M5" value="57.010142580698215" />
-      <entry key="M10" value="76.12858124685799" />
-      <entry key="M15" value="88.556396251641" />
-      <entry key="M30" value="121.6265398900583" />
-      <entry key="H1" value="184.48152313061982" />
-      <entry key="H2" value="295.12702212367674" />
-      <entry key="H4" value="459.46968083305836" />
-      <entry key="D1" value="1638.2361914559622" />
-      <entry key="W1" value="2777.6457985324064" />
+      <entry key="MS100" value="0.002565890040827246" />
+      <entry key="MS500" value="0.6754784851322063" />
+      <entry key="S2" value="2.81723608969365" />
+      <entry key="S5" value="3.9460684696747395" />
+      <entry key="S10" value="4.439265555200501" />
+      <entry key="S30" value="5.964387771065257" />
+      <entry key="S60" value="11.192442062858628" />
+      <entry key="M2" value="22.57183814399945" />
+      <entry key="M5" value="48.47095673772189" />
+      <entry key="M10" value="71.48228239506383" />
+      <entry key="M15" value="85.90956265756282" />
+      <entry key="M30" value="121.25824975387988" />
+      <entry key="H1" value="185.3652287374707" />
+      <entry key="H2" value="296.8164150897883" />
+      <entry key="H4" value="461.8855843613454" />
+      <entry key="D1" value="1641.6971646067182" />
+      <entry key="W1" value="2782.272878839993" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -131,30 +131,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.DraftsimApplication.executor": "Run",
-    "git-widget-placeholder": "platform-credits",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/beckchandler/IdeaProjects/Project3/frontend/src/weatherAppParts",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
-    "ts.external.directory.path": "/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DraftsimApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;platform-credits&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/beckchandler/IdeaProjects/Project3/frontend/src/weatherAppParts&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.completion.inline&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/beckchandler/IdeaProjects/Project3/frontend/node_modules/@typescript/typescript-darwin-arm64/lib&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend/src/weatherAppParts" />
