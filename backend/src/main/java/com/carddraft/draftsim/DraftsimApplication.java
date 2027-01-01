@@ -10,4 +10,6 @@ public class DraftsimApplication {
 		SpringApplication.run(DraftsimApplication.class, args);
 	}
 
+	// TODO: init rest client bean
+
 }
