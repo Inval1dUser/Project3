@@ -25,7 +25,7 @@ public class Auction {
     private Long ownedCardId;
 
     @Column(name="starting_price", nullable = false)
-    private Long startingPrice;
+    private Integer startingPrice;
 
     @Column(name="current_bid")
     private Integer currentBid;

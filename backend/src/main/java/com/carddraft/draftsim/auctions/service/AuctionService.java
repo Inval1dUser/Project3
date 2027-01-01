@@ -114,7 +114,7 @@ public class AuctionService {
         }
         //prevent sellers from bidding their own cards
         if (auction.getSellerId().equals(bidderId)) {
-            throw new InvalidBidException("You can not bid on your own auction.");
+            throw new InvalidBidException("You cannot bid on your own auction.");
         }
 
         Integer bidAmount = request.bidAmount();
@@ -158,6 +158,9 @@ public class AuctionService {
 
         if(auction.getBuyNowPrice() == null){
             throw new InvalidAuctionException("Buy now is not available for this auction.");
+        }
+        if(auction.getSellerId().equals(buyerId)){
+            throw new InvalidAuctionException("You cannot buy your own card.");
         }
 
         //Once bidding starts, then buy now feature becomes disabled
