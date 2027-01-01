@@ -2,9 +2,12 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import Navbar from "./weatherAppParts/Navbar.tsx";
+import { useNavigate } from 'react-router'
+import Navbar from "./components/Navbar.tsx";
 
 function App() {
+  const navigate = useNavigate()
+
   return (
       <>
         <section id="navbar">
@@ -23,7 +26,7 @@ function App() {
           </p>
         </div>
         <section>
-          <button type="button" className="login-button">
+          <button type="button" className="login-button" onClick={() => navigate('/login')}>
             Login
           </button>
           <button type="button" className="register-button">
