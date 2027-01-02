@@ -2,6 +2,7 @@ package com.carddraft.draftsim.auctions.model;
 import jakarta.persistence.*;
 
 import java.time.Instant;
+import java.util.UUID;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -26,7 +27,7 @@ public class Bid {
     private Auction auction;
 
     @Column(name="bidder_id", nullable = false)
-    private Long bidderId;
+    private UUID bidderId;
 
     @Column(name="bid_amount", nullable = false)
     private Integer bidAmount;

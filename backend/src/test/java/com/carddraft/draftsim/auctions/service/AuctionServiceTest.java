@@ -26,7 +26,7 @@ import java.time.Instant;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
 import java.util.Optional;
-
+import java.util.UUID;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
@@ -43,6 +43,10 @@ class AuctionServiceTest {
     private AuctionService auctionService;
 
     private Auction auction;
+    private final UUID sellerId = UUID.randomUUID();
+    private final UUID highestBidderId = UUID.randomUUID();
+    private final UUID bidderId = UUID.randomUUID();
+    private final UUID ownedCardId = UUID.randomUUID();
 
     // Creates sample auction data before each test.
     @BeforeEach
@@ -51,11 +55,11 @@ class AuctionServiceTest {
         auction = new Auction();
 
         auction.setId(1L);
-        auction.setSellerId(101L);
-        auction.setOwnedCardId(501L);
+        auction.setSellerId(sellerId);
+        auction.setOwnedCardId(ownedCardId);
         auction.setStartingPrice(10);
         auction.setCurrentBid(20);
-        auction.setHighestBidderId(102L);
+        auction.setHighestBidderId(highestBidderId);
         auction.setBuyNowPrice(50);
         auction.setStartTime(Instant.now());
         auction.setEndTime(Instant.now().plusSeconds(3600));
@@ -77,7 +81,7 @@ class AuctionServiceTest {
         assertNotNull(result);
         assertEquals(1, result.size());
         assertEquals(1L, result.get(0).id());
-        assertEquals(101L, result.get(0).sellerId());
+        assertEquals(sellerId, result.get(0).sellerId());
         assertEquals(20, result.get(0).currentBid());
         assertEquals(AuctionStatus.ACTIVE, result.get(0).status());
 
@@ -121,8 +125,8 @@ class AuctionServiceTest {
         // Assert
         assertNotNull(result);
         assertEquals(1L, result.id());
-        assertEquals(101L, result.sellerId());
-        assertEquals(501L, result.ownedCardId());
+        assertEquals(sellerId, result.sellerId());
+        assertEquals(ownedCardId, result.ownedCardId());
         assertEquals(10, result.startingPrice());
         assertEquals(20, result.currentBid());
         assertEquals(50, result.buyNowPrice());
@@ -160,7 +164,7 @@ class AuctionServiceTest {
 
         bid.setId(1L);
         bid.setAuction(auction);
-        bid.setBidderId(102L);
+        bid.setBidderId(highestBidderId);
         bid.setBidAmount(20);
         bid.setBidTime(Instant.now());
 
@@ -178,7 +182,7 @@ class AuctionServiceTest {
         assertEquals(1, result.size());
         assertEquals(1L, result.get(0).id());
         assertEquals(1L, result.get(0).auctionId());
-        assertEquals(102L, result.get(0).bidderId());
+        assertEquals(highestBidderId, result.get(0).bidderId());
         assertEquals(20, result.get(0).bidAmount());
         assertEquals(bid.getBidTime(), result.get(0).bidTime());
 
@@ -241,10 +245,10 @@ class AuctionServiceTest {
 
         // Arrange
         CreateAuctionRequest request =
-                new CreateAuctionRequest(501L, 10, 50, 24);
+                new CreateAuctionRequest(ownedCardId, 10, 50, 24);
 
         when(auctionRepository.existsByOwnedCardIdAndStatus(
-                501L, AuctionStatus.ACTIVE)).thenReturn(false);
+                ownedCardId, AuctionStatus.ACTIVE)).thenReturn(false);
 
         when(auctionRepository.save(any(Auction.class)))
                 .thenAnswer(invocation -> {
@@ -255,13 +259,13 @@ class AuctionServiceTest {
 
         // Act
         AuctionResponse result =
-                auctionService.createAuction(101L, request);
+                auctionService.createAuction(sellerId, request);
 
         // Assert
         assertNotNull(result);
         assertEquals(1L, result.id());
-        assertEquals(101L, result.sellerId());
-        assertEquals(501L, result.ownedCardId());
+        assertEquals(sellerId, result.sellerId());
+        assertEquals(ownedCardId, result.ownedCardId());
         assertEquals(10, result.startingPrice());
         assertEquals(50, result.buyNowPrice());
         assertEquals(AuctionStatus.ACTIVE, result.status());
@@ -281,10 +285,10 @@ class AuctionServiceTest {
     void createAuction_ShouldCreateAuction_WhenBuyNowPriceIsNull() {
 
         CreateAuctionRequest request =
-                new CreateAuctionRequest(501L, 10, null, 24);
+                new CreateAuctionRequest(ownedCardId, 10, null, 24);
 
         when(auctionRepository.existsByOwnedCardIdAndStatus(
-                501L, AuctionStatus.ACTIVE)).thenReturn(false);
+                ownedCardId, AuctionStatus.ACTIVE)).thenReturn(false);
 
         when(auctionRepository.save(any(Auction.class)))
                 .thenAnswer(invocation -> {
@@ -294,7 +298,7 @@ class AuctionServiceTest {
                 });
 
         AuctionResponse result =
-                auctionService.createAuction(101L, request);
+                auctionService.createAuction(sellerId, request);
 
         assertNotNull(result);
         assertNull(result.buyNowPrice());
@@ -310,11 +314,11 @@ class AuctionServiceTest {
     void createAuction_ShouldThrowException_WhenBuyNowPriceIsLower() {
 
         CreateAuctionRequest request =
-                new CreateAuctionRequest(501L, 20, 10, 24);
+                new CreateAuctionRequest(ownedCardId, 20, 10, 24);
 
         InvalidAuctionException exception = assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.createAuction(101L, request)
+                () -> auctionService.createAuction(sellerId, request)
         );
 
         assertEquals(
@@ -330,11 +334,11 @@ class AuctionServiceTest {
     void createAuction_ShouldThrowException_WhenPricesAreEqual() {
 
         CreateAuctionRequest request =
-                new CreateAuctionRequest(501L, 20, 20, 24);
+                new CreateAuctionRequest(ownedCardId, 20, 20, 24);
 
         assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.createAuction(101L, request)
+                () -> auctionService.createAuction(sellerId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -346,14 +350,14 @@ class AuctionServiceTest {
     void createAuction_ShouldThrowException_WhenCardAlreadyListed() {
 
         CreateAuctionRequest request =
-                new CreateAuctionRequest(501L, 10, 50, 24);
+                new CreateAuctionRequest(ownedCardId, 10, 50, 24);
 
         when(auctionRepository.existsByOwnedCardIdAndStatus(
-                501L, AuctionStatus.ACTIVE)).thenReturn(true);
+                ownedCardId, AuctionStatus.ACTIVE)).thenReturn(true);
 
         InvalidAuctionException exception = assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.createAuction(101L, request)
+                () -> auctionService.createAuction(sellerId, request)
         );
 
         assertEquals("This card is already listed to auction.",
@@ -379,17 +383,17 @@ class AuctionServiceTest {
                 });
 
         BidResponse result =
-                auctionService.placeBid(1L, 103L, request);
+                auctionService.placeBid(1L, bidderId, request);
 
         assertNotNull(result);
         assertEquals(1L, result.id());
         assertEquals(1L, result.auctionId());
-        assertEquals(103L, result.bidderId());
+        assertEquals(bidderId, result.bidderId());
         assertEquals(30, result.bidAmount());
         assertNotNull(result.bidTime());
 
         assertEquals(30, auction.getCurrentBid());
-        assertEquals(103L, auction.getHighestBidderId());
+        assertEquals(bidderId, auction.getHighestBidderId());
 
         verify(auctionRepository).save(auction);
         verify(bidRepository).save(any(Bid.class));
@@ -417,11 +421,11 @@ class AuctionServiceTest {
                 });
 
         BidResponse result =
-                auctionService.placeBid(1L, 103L, request);
+                auctionService.placeBid(1L, bidderId, request);
 
         assertNotNull(result);
         assertEquals(10, result.bidAmount());
-        assertEquals(103L, result.bidderId());
+        assertEquals(bidderId, result.bidderId());
         assertEquals(10, auction.getCurrentBid());
 
         verify(auctionRepository).save(auction);
@@ -440,7 +444,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionNotFoundException.class,
-                () -> auctionService.placeBid(999L, 103L, request)
+                () -> auctionService.placeBid(999L, bidderId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -459,7 +463,7 @@ class AuctionServiceTest {
 
         InvalidBidException exception = assertThrows(
                 InvalidBidException.class,
-                () -> auctionService.placeBid(1L, 101L, request)
+                () -> auctionService.placeBid(1L, sellerId, request)
         );
 
         assertEquals("You cannot bid on your own auction.",
@@ -484,7 +488,7 @@ class AuctionServiceTest {
 
         InvalidBidException exception = assertThrows(
                 InvalidBidException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         assertEquals("Bid must be at least the starting price.",
@@ -506,7 +510,7 @@ class AuctionServiceTest {
 
         InvalidBidException exception = assertThrows(
                 InvalidBidException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         assertEquals("Bid must be higher than the current bid.",
@@ -528,7 +532,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 InvalidBidException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -549,7 +553,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionClosedException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -570,7 +574,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionClosedException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -591,7 +595,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionClosedException.class,
-                () -> auctionService.placeBid(1L, 103L, request)
+                () -> auctionService.placeBid(1L, bidderId, request)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -606,7 +610,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionNotFoundException.class,
-                () -> auctionService.buyNow(999L, 103L)
+                () -> auctionService.buyNow(999L, bidderId)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -625,7 +629,7 @@ class AuctionServiceTest {
 
         InvalidAuctionException exception = assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.buyNow(1L, 101L)
+                () -> auctionService.buyNow(1L, sellerId)
         );
 
         assertEquals("You cannot buy your own card.",
@@ -648,7 +652,7 @@ class AuctionServiceTest {
 
         InvalidAuctionException exception = assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.buyNow(1L, 103L)
+                () -> auctionService.buyNow(1L, bidderId)
         );
 
         assertEquals("Buy now is not available for this auction.",
@@ -667,7 +671,7 @@ class AuctionServiceTest {
 
         InvalidAuctionException exception = assertThrows(
                 InvalidAuctionException.class,
-                () -> auctionService.buyNow(1L, 103L)
+                () -> auctionService.buyNow(1L, bidderId)
         );
 
         assertEquals("Buy now is closed because bidding has already started.",
@@ -688,7 +692,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionClosedException.class,
-                () -> auctionService.buyNow(1L, 103L)
+                () -> auctionService.buyNow(1L, bidderId)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -706,7 +710,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 AuctionClosedException.class,
-                () -> auctionService.buyNow(1L, 103L)
+                () -> auctionService.buyNow(1L, bidderId)
         );
 
         verify(auctionRepository, never()).save(any(Auction.class));
@@ -725,7 +729,7 @@ class AuctionServiceTest {
 
         assertThrows(
                 UnsupportedOperationException.class,
-                () -> auctionService.buyNow(1L, 103L)
+                () -> auctionService.buyNow(1L, bidderId)
         );
 
         assertEquals(AuctionStatus.ACTIVE, auction.getStatus());
@@ -829,7 +833,7 @@ class AuctionServiceTest {
     void closeAuction_ShouldNotSettle_WhenPaymentIntegrationIsPending() {
 
         auction.setEndTime(Instant.now().minusSeconds(60));
-        auction.setHighestBidderId(102L);
+        auction.setHighestBidderId(highestBidderId);
         auction.setCurrentBid(20);
 
         when(auctionRepository.findById(1L))

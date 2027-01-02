@@ -20,6 +20,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
+import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
@@ -71,7 +72,7 @@ public class AuctionService {
         return bidRepository.findByAuctionIdOrderByBidTimeDesc(auctionId).stream().map(this::mapToBidResponse).toList();
     }
     @Transactional
-    public AuctionResponse createAuction(Long sellerId, CreateAuctionRequest request){
+    public AuctionResponse createAuction(UUID sellerId, CreateAuctionRequest request){
         if(request.buyNowPrice() != null && request.buyNowPrice() <= request.startingPrice()){
             throw new InvalidAuctionException("Buy now price must be greater than the starting price.");
         }
@@ -103,7 +104,7 @@ public class AuctionService {
     //Implement --- place bid on an active auction
 
     @Transactional
-    public BidResponse placeBid(Long auctionId, Long bidderId, BidRequest request){
+    public BidResponse placeBid(Long auctionId, UUID bidderId, BidRequest request){
 
         // find auction
         Auction auction = auctionRepository.findById(auctionId).orElseThrow(() -> new AuctionNotFoundException(auctionId));
@@ -147,7 +148,7 @@ public class AuctionService {
     }
 
     @Transactional
-    public AuctionResponse buyNow(Long auctionId, Long buyerId){
+    public AuctionResponse buyNow(Long auctionId, UUID buyerId){
 
         Auction auction = auctionRepository.findById(auctionId).orElseThrow(() -> new AuctionNotFoundException(auctionId));
 
@@ -176,7 +177,7 @@ public class AuctionService {
         return mapToAuctionResponse(savedAuction);
 
     }
-    private void processBuyNowPurchase(Auction auction, Long buyerId){
+    private void processBuyNowPurchase(Auction auction, UUID buyerId){
         throw new UnsupportedOperationException("Payment and ownership integration is pending.");
     }
 

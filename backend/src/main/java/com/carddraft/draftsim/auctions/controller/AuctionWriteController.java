@@ -15,6 +15,8 @@ import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
+import java.util.UUID;
+
 @RestController
 @RequestMapping("/api/auctions")
 @RequiredArgsConstructor
@@ -27,7 +29,7 @@ public class AuctionWriteController {
     @PostMapping
     public ResponseEntity<AuctionResponse> createAuction(
             @Valid @RequestBody CreateAuctionRequest request,
-            @AuthenticationPrincipal Long sellerId){
+            @AuthenticationPrincipal UUID sellerId){
         requireUserId(sellerId);
 
         AuctionResponse response = auctionService.createAuction(sellerId, request);
@@ -38,7 +40,7 @@ public class AuctionWriteController {
     public ResponseEntity<BidResponse> placeBid(
             @PathVariable("auctionId") Long auctionId,
             @Valid @RequestBody BidRequest request,
-            @AuthenticationPrincipal Long bidderId){
+            @AuthenticationPrincipal UUID bidderId){
 
         requireUserId(bidderId);
 
@@ -49,13 +51,13 @@ public class AuctionWriteController {
 
 
     @PostMapping("/{auctionId}/buy-now")
-    public ResponseEntity<AuctionResponse> buyNow(@PathVariable("auctionId") Long auctionId, @AuthenticationPrincipal Long buyerId){
+    public ResponseEntity<AuctionResponse> buyNow(@PathVariable("auctionId") Long auctionId, @AuthenticationPrincipal UUID buyerId){
         requireUserId(buyerId);
 
         return ResponseEntity.ok(auctionService.buyNow(auctionId, buyerId));
 
     }
-    private void requireUserId(Long userId){
+    private void requireUserId(UUID userId){
         if(userId == null){
             throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Authenticated user is required.");
         }

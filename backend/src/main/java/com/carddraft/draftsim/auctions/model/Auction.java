@@ -6,9 +6,10 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.time.Instant;
+import java.util.UUID;
 
 @Entity
-@Table
+@Table (name = "auctions")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -19,10 +20,10 @@ public class Auction {
     private Long id;
 
     @Column(name="seller_id", nullable = false)
-    private Long sellerId;
+    private UUID sellerId;
 
     @Column(name="owned_car_id", nullable = false)
-    private Long ownedCardId;
+    private UUID ownedCardId;
 
     @Column(name="starting_price", nullable = false)
     private Integer startingPrice;
@@ -31,7 +32,7 @@ public class Auction {
     private Integer currentBid;
 
     @Column(name="highest_biddder_id")
-    private Long highestBidderId;
+    private UUID highestBidderId;
 
     @Column(name="buy_now_price")
     private Integer buyNowPrice;

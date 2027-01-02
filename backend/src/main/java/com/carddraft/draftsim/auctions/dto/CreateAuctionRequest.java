@@ -3,11 +3,12 @@ package com.carddraft.draftsim.auctions.dto;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
 
+import java.util.UUID;
+
 public record CreateAuctionRequest (
 
     @NotNull(message="Card Id is required")
-    @Positive(message="Card Id must be positive")
-    Long ownedCardId,
+    UUID ownedCardId,
 
     @NotNull(message="Starting price is required")
     @Positive(message="Starting price must be positive")

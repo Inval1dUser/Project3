@@ -5,6 +5,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.UUID;
 
 public interface BidRepository extends JpaRepository<Bid, Long> {
 
@@ -15,7 +16,7 @@ public interface BidRepository extends JpaRepository<Bid, Long> {
     Optional<Bid> findTopByAuctionOrderByBidAmountDesc(Long auctionId);
 
     //all bids placed by a specific user
-    List<Bid> findByBidderIdOrderByBidTimeDesc(Long bidderId);
+    List<Bid> findByBidderIdOrderByBidTimeDesc(UUID bidderId);
 
     //total no of bids on an auction
     Long countByAuctionId(Long auctionId);
